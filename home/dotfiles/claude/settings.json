@@ -33,8 +33,5 @@
     "deny": [],
     "ask": [],
     "defaultMode": "bypassPermissions"
-  },
-  "enabledPlugins": {
-    "typescript-lsp@claude-plugins-official": true
   }
 }
